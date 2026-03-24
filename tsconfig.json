@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/components/AnimatedText.jsx", "app/components/Card.jsx", "app/components/LiveClock.jsx", "app/components/Navbar.jsx", "app/page.jsx", "app/layout.jsx"  ],
   "exclude": ["node_modules"]
 }
